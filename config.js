@@ -7,7 +7,7 @@ window.HOTEL_CONFIG = {
   },
   assets: {
     logo: "./assets/images/hotel-logo.png",
-    heroImage: "./assets/images/hotel-tour.jpg"
+    heroImage: "./assets/images/hero.jpg"
   },
   reservationPhones: [],
   additionalContactNumbers: [],
@@ -16,7 +16,7 @@ window.HOTEL_CONFIG = {
   websiteUrl: "https://hotel-yarmouk.vercel.app/en",
   shareUrl: "", // Optional public concierge URL. Local previews fall back to websiteUrl.
   bookingUrl: "",
-  googleMapsUrl: "",
+  googleMapsUrl: "https://maps.app.goo.gl/yjBcXWi7sBNWDFCf7",
   email: "",
   // Each photo can be replaced independently with another local path.
   tours: [

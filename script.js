@@ -5,6 +5,7 @@
     en: {
       language: "Language", skip: "Skip to concierge", intro: "Your gateway to an exceptional stay.",
       service: "At Your Service", whatsapp: "WhatsApp Concierge", website: "Visit Our Website",
+      maps: "Find Us on Google Maps",
       tours: "Explore Virtual Tours", experiences: "Virtual Experiences", experiencesTitle: "A Closer Look",
       experiencesIntro: "Discover Al Yarmouk International Hotel through immersive 360° experiences, wherever you are.",
       tourLabel: "360° Virtual Experience", openTour: "Explore in 360°",
@@ -20,6 +21,7 @@
     ar: {
       language: "اللغة", skip: "انتقل إلى خدمات الضيوف", intro: "بوابتك إلى إقامة استثنائية.",
       service: "في خدمتكم", whatsapp: "تواصل معنا عبر واتساب", website: "زيارة موقعنا الإلكتروني",
+      maps: "موقع الفندق على الخريطة",
       tours: "استكشف الجولات الافتراضية", experiences: "الجولات الافتراضية", experiencesTitle: "نظرة عن قرب",
       experiencesIntro: "اكتشف فندق اليرموك الدولي من خلال جولات افتراضية غامرة بتقنية 360°، أينما كنت.",
       tourLabel: "جولة افتراضية بتقنية 360°", openTour: "استكشف بتقنية 360°",
@@ -34,6 +36,7 @@
     ckb: {
       language: "زمان", skip: "بڕۆ بۆ خزمەتگوزارییەکانی میوانان", intro: "دەروازەیەک بۆ مانەوەیەکی ناوازە.",
       service: "لە خزمەتتداین", whatsapp: "پەیوەندیمان پێوە بکە لە واتسئاپ", website: "سەردانی ماڵپەڕەکەمان بکە",
+      maps: "شوێنی هۆتێل لەسەر نەخشە",
       tours: "گەشتە مەجازییەکان ببینە", experiences: "گەشتە مەجازییەکان", experiencesTitle: "لە نزیکەوە ببینە",
       experiencesIntro: "لە هەر شوێنێک بیت، بە گەشتە مەجازییەکانی ٣٦٠ پلە هۆتێلی نێودەوڵەتیی یەرمووک بناسە.",
       tourLabel: "گەشتی مەجازیی ٣٦٠ پلە", openTour: "بە ٣٦٠ پلە بیبینە",
@@ -226,6 +229,7 @@
   const destinations = {
     whatsapp: webUrl(config.whatsappUrl) || whatsappFromNumber,
     website: webUrl(config.websiteUrl),
+    maps: webUrl(config.googleMapsUrl),
     tours: tourCards.length ? "#virtual-tours" : "",
     instagram: webUrl(config.socialUrls.instagram),
     facebook: webUrl(config.socialUrls.facebook),
